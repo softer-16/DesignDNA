@@ -1,0 +1,356 @@
+{
+  "version": "1.0",
+  "note": "confirmed 为作者明确喜欢；neutral/disliked/proposal 仅供记录，不作为默认主题。",
+  "palettes": [
+    {
+      "id": "rose",
+      "name": "玫瑰画册",
+      "status": "confirmed",
+      "colors": {
+        "background": "#F8F2E9",
+        "primary": "#782D47",
+        "surface-accent": "#DDA6AC",
+        "surface-secondary": "#C9D0B5",
+        "highlight": "#E9DAB3",
+        "text": "#412A3C"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#000000",
+          "contrast": 18.87
+        },
+        "primary": {
+          "foreground": "#FFFFFF",
+          "contrast": 9.27
+        },
+        "surface-accent": {
+          "foreground": "#000000",
+          "contrast": 10.12
+        },
+        "surface-secondary": {
+          "foreground": "#000000",
+          "contrast": 13.17
+        },
+        "highlight": {
+          "foreground": "#000000",
+          "contrast": 15.14
+        }
+      }
+    },
+    {
+      "id": "emerald",
+      "name": "翡翠与珊瑚",
+      "status": "confirmed",
+      "colors": {
+        "background": "#F4ECDD",
+        "primary": "#234D43",
+        "surface-accent": "#D28B7D",
+        "surface-secondary": "#A8BEA9",
+        "highlight": "#E9CB83",
+        "text": "#253C32"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#000000",
+          "contrast": 17.89
+        },
+        "primary": {
+          "foreground": "#FFFFFF",
+          "contrast": 9.48
+        },
+        "surface-accent": {
+          "foreground": "#000000",
+          "contrast": 7.73
+        },
+        "surface-secondary": {
+          "foreground": "#000000",
+          "contrast": 10.6
+        },
+        "highlight": {
+          "foreground": "#000000",
+          "contrast": 13.33
+        }
+      }
+    },
+    {
+      "id": "gallery",
+      "name": "现代艺术馆",
+      "status": "confirmed",
+      "colors": {
+        "background": "#F7EBD5",
+        "primary": "#9B302A",
+        "surface-accent": "#E6BC59",
+        "surface-secondary": "#7892AC",
+        "highlight": "#DE9B87",
+        "text": "#342C30"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#000000",
+          "contrast": 17.8
+        },
+        "primary": {
+          "foreground": "#FFFFFF",
+          "contrast": 7.37
+        },
+        "surface-accent": {
+          "foreground": "#000000",
+          "contrast": 11.7
+        },
+        "surface-secondary": {
+          "foreground": "#000000",
+          "contrast": 6.51
+        },
+        "highlight": {
+          "foreground": "#000000",
+          "contrast": 9.14
+        }
+      }
+    },
+    {
+      "id": "terracotta",
+      "name": "赤陶与橄榄",
+      "status": "confirmed",
+      "colors": {
+        "background": "#F1E7D7",
+        "primary": "#525D3E",
+        "surface-accent": "#B8674E",
+        "surface-secondary": "#B1B38A",
+        "highlight": "#DCB887",
+        "text": "#49382E"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#000000",
+          "contrast": 17.15
+        },
+        "primary": {
+          "foreground": "#FFFFFF",
+          "contrast": 7.01
+        },
+        "surface-accent": {
+          "foreground": "#000000",
+          "contrast": 5.09
+        },
+        "surface-secondary": {
+          "foreground": "#000000",
+          "contrast": 9.68
+        },
+        "highlight": {
+          "foreground": "#000000",
+          "contrast": 11.25
+        }
+      }
+    },
+    {
+      "id": "iris",
+      "name": "鸢尾与香槟",
+      "status": "neutral",
+      "colors": {
+        "background": "#F1E9DF",
+        "primary": "#51405F",
+        "surface-accent": "#B5A3C7",
+        "surface-secondary": "#CFB6C1",
+        "highlight": "#DCC28C",
+        "text": "#362D41"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#000000",
+          "contrast": 17.46
+        },
+        "primary": {
+          "foreground": "#FFFFFF",
+          "contrast": 9.34
+        },
+        "surface-accent": {
+          "foreground": "#000000",
+          "contrast": 9.03
+        },
+        "surface-secondary": {
+          "foreground": "#000000",
+          "contrast": 11.11
+        },
+        "highlight": {
+          "foreground": "#000000",
+          "contrast": 12.14
+        }
+      }
+    },
+    {
+      "id": "midnight",
+      "name": "午夜蓝与胭脂",
+      "status": "neutral",
+      "colors": {
+        "background": "#F4E9DE",
+        "primary": "#233D55",
+        "surface-accent": "#C47F8D",
+        "surface-secondary": "#9DB1BD",
+        "highlight": "#DDBB76",
+        "text": "#283344"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#000000",
+          "contrast": 17.56
+        },
+        "primary": {
+          "foreground": "#FFFFFF",
+          "contrast": 11.23
+        },
+        "surface-accent": {
+          "foreground": "#000000",
+          "contrast": 6.77
+        },
+        "surface-secondary": {
+          "foreground": "#000000",
+          "contrast": 9.46
+        },
+        "highlight": {
+          "foreground": "#000000",
+          "contrast": 11.44
+        }
+      }
+    },
+    {
+      "id": "parisian",
+      "name": "巴黎缪斯",
+      "status": "disliked",
+      "colors": {
+        "background": "#F6EFE5",
+        "primary": "#533B39",
+        "surface-accent": "#E9B9C8",
+        "surface-secondary": "#A8BDCF",
+        "highlight": "#D7CB9D",
+        "text": "#533B39"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#000000",
+          "contrast": 18.4
+        },
+        "primary": {
+          "foreground": "#FFFFFF",
+          "contrast": 10.23
+        },
+        "surface-accent": {
+          "foreground": "#000000",
+          "contrast": 12.24
+        },
+        "surface-secondary": {
+          "foreground": "#000000",
+          "contrast": 10.85
+        },
+        "highlight": {
+          "foreground": "#000000",
+          "contrast": 12.92
+        }
+      }
+    },
+    {
+      "id": "peach-cobalt",
+      "name": "蜜桃与钴蓝",
+      "status": "disliked",
+      "colors": {
+        "background": "#F7F0E7",
+        "primary": "#3048A5",
+        "surface-accent": "#F0B6A3",
+        "surface-secondary": "#DF9F49",
+        "highlight": "#292C42",
+        "text": "#292C42"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#000000",
+          "contrast": 18.57
+        },
+        "primary": {
+          "foreground": "#FFFFFF",
+          "contrast": 8.09
+        },
+        "surface-accent": {
+          "foreground": "#000000",
+          "contrast": 11.93
+        },
+        "surface-secondary": {
+          "foreground": "#000000",
+          "contrast": 9.19
+        },
+        "highlight": {
+          "foreground": "#FFFFFF",
+          "contrast": 13.7
+        }
+      }
+    },
+    {
+      "id": "digital-couture",
+      "name": "数字高定",
+      "status": "disliked",
+      "colors": {
+        "background": "#F3F0EA",
+        "primary": "#242426",
+        "surface-accent": "#E4B8CB",
+        "surface-secondary": "#D4DE80",
+        "highlight": "#A89FB6",
+        "text": "#242426"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#000000",
+          "contrast": 18.46
+        },
+        "primary": {
+          "foreground": "#FFFFFF",
+          "contrast": 15.49
+        },
+        "surface-accent": {
+          "foreground": "#000000",
+          "contrast": 12.02
+        },
+        "surface-secondary": {
+          "foreground": "#000000",
+          "contrast": 14.56
+        },
+        "highlight": {
+          "foreground": "#000000",
+          "contrast": 8.3
+        }
+      }
+    },
+    {
+      "id": "night-studio",
+      "name": "深色工作室候选",
+      "status": "proposal",
+      "colors": {
+        "background": "#202321",
+        "primary": "#E9E6DB",
+        "surface-accent": "#343C34",
+        "surface-secondary": "#553B44",
+        "highlight": "#494333",
+        "text": "#E9E6DB"
+      },
+      "readable_foregrounds": {
+        "background": {
+          "foreground": "#FFFFFF",
+          "contrast": 15.86
+        },
+        "primary": {
+          "foreground": "#000000",
+          "contrast": 16.81
+        },
+        "surface-accent": {
+          "foreground": "#FFFFFF",
+          "contrast": 11.4
+        },
+        "surface-secondary": {
+          "foreground": "#FFFFFF",
+          "contrast": 10.02
+        },
+        "highlight": {
+          "foreground": "#FFFFFF",
+          "contrast": 9.84
+        }
+      }
+    }
+  ]
+}
