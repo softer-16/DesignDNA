@@ -1,4 +1,4 @@
-# Personal Design Skill V1.0
+# Personal Design Skill V2（研究候选版）
 
 自包含 Agent Skill（SKILL.md 含 name/description YAML front matter），适用于 Codex 或能读取本地文件的其他 Agent。
 
@@ -16,3 +16,6 @@
 
 ## 文件导航
 SKILL.md 为入口；references/PERSONAL_AESTHETICS.md 为档案；feedback-log.md 为八轮记录；其余 references 文件为专项规范、反例、来源和验收。assets/ 为颜色角色和 CSS tokens；scripts/check_package.py 为结构与颜色检查，不是审美评分。原版 PPT 预览尚未迁移。
+
+## V2 研究入口
+先读 [SKILL.md](SKILL.md)，再按任务使用 [设计决策与证据门](workflows/design-gates.md)、[专项技法](techniques/design-methods.md)、[偏好分级](preferences/profile-policy.md)、[案例目录](references/case-catalog.md)。[失败案例](feedback/failure-ledger.md)、[盲测协议](benchmarks/protocol.md)、[B01 固定任务](benchmarks/fixtures/B01.md)、[朋友问卷蓝图](research/friends-survey.md)、[V1 审计](research/audit-v1.md) 用于维护与验证。main 保留 V1；V2 未完成真实 Agent 盲测，不宣称改善。原始预览、许可及安装验证仍待处理。
